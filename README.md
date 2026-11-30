@@ -4,7 +4,7 @@
 
 **UVR5 — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![UVR5 Screenshot](https://img.pconline.com.cn/images/upload/upc/tx/pcncc/2506/21/c49/527502282_1750464997647.png?v=535c6e)](./docs/QUICKSTART.md)
+[![UVR5 Screenshot](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg?v=535c6e)](./docs/QUICKSTART.md)
 
 [![UVR5 Setup Banner](./static/app-view.svg)](./docs/QUICKSTART.md)
 
@@ -25,10 +25,6 @@
 - **Pre-Bundled CUDA 12.8 & Triton**: Ready-to-run Windows x64 environment for **UVR5** with zero dependency conflicts.
 - **One-Click Local WebUI & API Server**: Starts both the interactive browser studio (`127.0.0.1:7860`) and OpenAI-compatible API endpoint.
 - **FlashAttention-2 & SageAttention**: Accelerated attention kernels for up to 2.4x faster generation throughput.
-
-## Interface & In-Game Preview
-
-[![UVR5 Preview](https://picx.zhimg.com/v2-77b33b7d0cf9a0c98aef09c416ddb8ab_720w.jpg?source=172ae18b&v=5c6e2e)](./docs/QUICKSTART.md)
 
 ---
 
